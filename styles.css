@@ -42,7 +42,6 @@ body {
     min-height: 100vh;
 }
 
- 
 .site-header {
     background: linear-gradient(135deg, var(--navy-dark), var(--navy));
     color: var(--white);
@@ -57,6 +56,15 @@ body {
     display: flex;
     align-items: center;
     gap: 15px;
+}
+
+.logo-area img {
+    width: 56px;
+    height: 56px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    background: var(--white);
 }
 
 .logo-badge {
@@ -92,7 +100,6 @@ body {
     text-align: right;
 }
 
- 
 .main-nav {
     background: var(--navy);
     display: flex;
@@ -124,7 +131,6 @@ body {
     font-weight: 600;
 }
 
- 
 .container {
     max-width: 960px;
     margin: 25px auto;
@@ -145,7 +151,6 @@ body {
     to { opacity: 1; transform: translateY(0); }
 }
 
- 
 .hero {
     background: linear-gradient(135deg, var(--navy), var(--navy-dark));
     color: var(--white);
@@ -173,7 +178,6 @@ body {
     flex-wrap: wrap;
 }
 
- 
 .stats-row {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
@@ -202,7 +206,6 @@ body {
     color: #777;
 }
 
- 
 .panel {
     background: var(--white);
     border-radius: 10px;
@@ -221,7 +224,6 @@ body {
     gap: 10px;
 }
 
- 
 .btn {
     padding: 13px 25px;
     border: none;
@@ -247,7 +249,6 @@ body {
 
 .btn-block { width: 100%; margin-top: 10px; }
 
- 
 .report-form {
     background: var(--white);
     border-radius: 12px;
@@ -291,7 +292,22 @@ body {
     box-shadow: 0 0 0 3px rgba(31,78,158,0.15);
 }
 
- 
+.checkbox-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--red);
+}
+
 .browse-controls {
     display: flex;
     flex-wrap: wrap;
@@ -352,7 +368,6 @@ body {
     margin-bottom: 8px;
 }
 
- 
 .badge {
     display: inline-block;
     padding: 4px 10px;
@@ -372,8 +387,8 @@ body {
 .badge.Closed { background: #666; }
 .badge.lost { background: var(--red); }
 .badge.found { background: var(--green); }
+.badge.theft { background: #9b1c1c; }
 
- 
 .track-search {
     display: flex;
     gap: 10px;
@@ -430,7 +445,6 @@ body {
 
 .status-flow li .mark { font-size: 18px; }
 
- 
 .claim-list {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -448,7 +462,6 @@ body {
 .claim-card h4 { color: var(--blue); margin-bottom: 4px; }
 .claim-card p { font-size: 13px; color: #666; margin-bottom: 10px; }
 
- 
 .modal {
     position: fixed;
     top: 0; left: 0; right: 0; bottom: 0;
@@ -485,7 +498,6 @@ body {
 
 .error { color: var(--red); font-size: 13px; margin-top: 8px; }
 
- 
 .admin-item {
     background: var(--white);
     border-radius: 10px;
@@ -507,7 +519,6 @@ body {
     border-radius: 6px;
 }
 
-  
 .report-item {
     display: flex;
     justify-content: space-between;
@@ -522,7 +533,6 @@ body {
 
 .report-item .rep-name { font-weight: 600; color: var(--blue); }
 
- 
 .hidden { display: none !important; }
 
 /* ===== FEEDBACK ===== */

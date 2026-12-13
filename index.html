@@ -8,53 +8,52 @@
 </head>
 <body>
 
-     
     <header class="site-header">
         <div class="logo-area">
             <img src="https://scontent.fmnl8-2.fna.fbcdn.net/v/t39.30808-1/762904019_122100098679423806_2619816364412474638_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s200x200&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeHHFcagyrMyCZsNJZnehq1J7ou__Lnl04Lui7_8ueXTgpOL-OPIfiILBmD5r4YOIrJbqAHAN_rS09jAee9wcyv4&_nc_ohc=wi8xs3rD3-YQ7kNvwEnZDM1&_nc_oc=AdoCk_hPFCfaKIYUpAgbgS1C2G_vKe-GgYVil2Q9Vbv1zpxabHNjDwR-6yg1nty9qus&_nc_zt=24&_nc_ht=scontent.fmnl8-2.fna&_nc_gid=asJj9QWPLekpY2jCdlfhnQ&_nc_ss=7a2a8&oh=00_AQKckJkn2JB_5RuI8iJcmFuQlnYFzE0bYMhQqVOTOEBOUw&oe=6A9A9C71" alt="Eclaro Academy Logo">
             <div>
                 <h1>CLAROFIND</h1>
-                <p class="tagline">Eclaro Academy Lost &amp; Found Management System</p>
+                <p class="tagline">Eclaro Academy Lost & Found Management System</p>
             </div>
         </div>
         <div class="header-right-group">
-            <button class="btn btn-secondary btn-sm" onclick="openPrivacyModal()">Data Privacy Notice</button>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="openPrivacyModal()">Data Privacy Notice</button>
             <p class="motto">"Helping students recover belongings faster inside the school."</p>
         </div>
     </header>
 
     <div id="privacy-modal" class="modal hidden">
         <div class="modal-content">
-            <span class="modal-close" onclick="closePrivacyModal()">&times;</span>
-            <h3>🔒 Data Privacy Notice (Data Notice)</h3>
+            <span class="modal-close" onclick="closePrivacyModal()">×</span>
+            <h3>🔒 Data Privacy Notice</h3>
             <p style="font-size:13px; line-height:1.6; color:#444; margin-bottom:15px;">
-                In compliance with the Data Privacy Act, all personal information, contact details, and item records collected through CLAROFIND are strictly used for school-based lost and found recovery inside Eclaro Academy premises, monitored in coordination with the Office of Student Affairs (OSA). Your data is kept secure and will not be shared externally.
+                In compliance with the Data Privacy Act, all personal information, contact details, and item records collected through CLAROFIND are strictly used for school-based lost and found recovery inside Eclaro Academy premises, monitored in coordination with the Office of Student Affairs (OSA) and designated school personnel. Your data is kept secure and will not be shared externally.
             </p>
-            <button class="btn btn-primary btn-block" onclick="closePrivacyModal()">I Understand</button>
+            <button type="button" class="btn btn-primary btn-block" onclick="closePrivacyModal()">I Understand</button>
         </div>
     </div>
 
     <!-- ===== NAVIGATION ===== -->
     <nav class="main-nav">
-        <button class="nav-btn active" data-page="home">Home</button>
-        <button class="nav-btn" data-page="report-lost">Report Lost</button>
-        <button class="nav-btn" data-page="report-found">Report Found</button>
-        <button class="nav-btn" data-page="browse">Browse Items</button>
-        <button class="nav-btn" data-page="track">Track Report</button>
-        <button class="nav-btn" data-page="claim">Claim Item</button>
-        <button class="nav-btn" data-page="admin">Admin Login</button>
+        <button type="button" class="nav-btn active" data-page="home">Home</button>
+        <button type="button" class="nav-btn" data-page="report-lost">Report Lost</button>
+        <button type="button" class="nav-btn" data-page="report-found">Report Found</button>
+        <button type="button" class="nav-btn" data-page="browse">Browse Items</button>
+        <button type="button" class="nav-btn" data-page="track">Track Report</button>
+        <button type="button" class="nav-btn" data-page="claim">Claim Item</button>
+        <button type="button" class="nav-btn" data-page="admin">Admin Login</button>
     </nav>
 
     <main class="container">
 
-         
+        <!-- ===== HOME ===== -->
         <section id="page-home" class="page active">
             <div class="hero">
                 <h2>Welcome to CLAROFIND</h2>
-                <p>Report lost or found items, track your reports, and securely claim belongings.</p>
+                <p>Report lost or found items inside Eclaro Academy, track your reports, and securely claim belongings using your auto-generated secret code.</p>
                 <div class="hero-actions">
-                    <button class="btn btn-primary" onclick="goPage('report-lost')">Report Lost Item</button>
-                    <button class="btn btn-secondary" onclick="goPage('report-found')">Report Found Item</button>
+                    <button type="button" class="btn btn-primary" onclick="goPage('report-lost')">Report Lost Item</button>
+                    <button type="button" class="btn btn-secondary" onclick="goPage('report-found')">Report Found Item</button>
                 </div>
             </div>
 
@@ -69,7 +68,7 @@
                 <h3>🔍 Search Items</h3>
                 <div class="search-bar">
                     <input type="text" id="home-search" placeholder="Search item name, category, location...">
-                    <button class="btn btn-primary" onclick="searchFromHome()">Search</button>
+                    <button type="button" class="btn btn-primary" onclick="searchFromHome()">Search</button>
                 </div>
             </div>
 
@@ -79,9 +78,10 @@
             </div>
         </section>
 
-        
+        <!-- ===== REPORT LOST ===== -->
         <section id="page-report-lost" class="page">
             <h2>📢 Report Lost Item</h2>
+            <p class="hint">A unique <strong>case-sensitive secret code</strong> will be automatically generated upon submission. Keep it safe—you will need it when claiming or deleting your report.</p>
             <form id="lost-form" class="report-form">
                 <div class="form-grid">
                     <div class="field">
@@ -89,11 +89,11 @@
                         <input type="text" id="lost-name" required>
                     </div>
                     <div class="field">
-                        <label>Grade &amp; Section *</label>
+                        <label>Grade & Section *</label>
                         <input type="text" id="lost-grade" placeholder="e.g. Grade 12 - ICT" required>
                     </div>
                     <div class="field">
-                        <label>LRN*</label>
+                        <label>LRN *</label>
                         <input type="text" id="lost-sid" required>
                     </div>
                     <div class="field">
@@ -106,21 +106,30 @@
                     </div>
                     <div class="field">
                         <label>Item Category *</label>
-                        <select id="lost-category" required>
+                        <select id="lost-category" onchange="toggleSpecify('lost')" required>
                             <option value="">-- Select Category --</option>
                             <option value="Electronics">📱 Electronics</option>
                             <option value="School Supplies">📚 School Supplies</option>
+                            <option value="Personal Belongings">👜 Personal Belongings</option>
+                            <option value="Paper">📄 Paper</option>
                             <option value="IDs">🪪 IDs</option>
                             <option value="Bags">🎒 Bags</option>
                             <option value="Clothing">👕 Clothing</option>
                             <option value="Others">📦 Others</option>
-                        </select>                
+                        </select>
+                        <input type="text" id="lost-category-specify" class="hidden" placeholder="Please specify category..." style="margin-top:8px;">
                     </div>
 
+                    <!-- Name una bago Short Description -->
                     <div class="field">
                         <label>Item Name *</label>
                         <input type="text" id="lost-item-name" required>
                     </div>
+                    <div class="field-full">
+                        <label>Short Description *</label>
+                        <textarea id="lost-desc" rows="3" placeholder="Short description of the item, unique marks, or details..." required></textarea>
+                    </div>
+
                     <div class="field">
                         <label>Color</label>
                         <input type="text" id="lost-color">
@@ -130,11 +139,7 @@
                         <input type="text" id="lost-brand">
                     </div>
                     <div class="field">
-                        <label>Date Lost *</label>
-                        <input type="date" id="lost-date" required>
-                    </div>
-                    <div class="field">
-                        <label>Location Lost (Inside School Premises) *</label>
+                        <label>Location Inside the School *</label>
                         <select id="lost-location" required>
                             <option value="">-- Select School Location --</option>
                             <option value="Computer Lab">Computer Lab</option>
@@ -146,22 +151,36 @@
                             <option value="School Corridor / Hallway">School Corridor / Hallway</option>
                         </select>
                     </div>
+                    <div class="field">
+                        <label>OSA & Companion / Co-Handler *</label>
+                        <input type="text" id="lost-osa-companion" placeholder="e.g. OSA + Teacher / Class Adviser / Guard" required>
+                    </div>
                     <div class="field-full">
-                        <label>Description *</label>
-                        <textarea id="lost-desc" rows="3" placeholder="Describe the item in detail, any unique marks..." required></textarea>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="lost-theft" value="Theft">
+                            <span>Possibility of Theft / Stolen</span>
+                        </label>
                     </div>
                     <div class="field">
-                        <label>Upload Photo (optional)</label>
-                        <input type="file" id="lost-photo" accept="image/*">
+                        <label>Upload Photo (Max 50MB, optional)</label>
+                        <input type="file" id="lost-photo" accept="image/*" data-max-mb="50">
+                        <small class="hint">Maximum file size: 50MB.</small>
+                    </div>
+
+                    <!-- Date sa baba -->
+                    <div class="field">
+                        <label>Date Lost *</label>
+                        <input type="date" id="lost-date" required>
                     </div>
                 </div>
                 <button type="submit" class="btn btn-primary btn-block">Submit Report</button>
             </form>
         </section>
 
-        
+        <!-- ===== REPORT FOUND ===== -->
         <section id="page-report-found" class="page">
             <h2>🔎 Report Found Item</h2>
+            <p class="hint">A unique <strong>case-sensitive secret code</strong> will be automatically generated upon submission for verification and record management.</p>
             <form id="found-form" class="report-form">
                 <div class="form-grid">
                     <div class="field">
@@ -169,7 +188,7 @@
                         <input type="text" id="found-name" required>
                     </div>
                     <div class="field">
-                        <label>Grade &amp; Section *</label>
+                        <label>Grade & Section *</label>
                         <input type="text" id="found-grade" required>
                     </div>
                     <div class="field">
@@ -178,27 +197,33 @@
                     </div>
                     <div class="field">
                         <label>Item Category *</label>
-                        <select id="found-category" required>
+                        <select id="found-category" onchange="toggleSpecify('found')" required>
                             <option value="">-- Select Category --</option>
                             <option value="Electronics">📱 Electronics</option>
                             <option value="School Supplies">📚 School Supplies</option>
+                            <option value="Personal Belongings">👜 Personal Belongings</option>
+                            <option value="Paper">📄 Paper</option>
                             <option value="IDs">🪪 IDs</option>
                             <option value="Bags">🎒 Bags</option>
                             <option value="Clothing">👕 Clothing</option>
                             <option value="Others">📦 Others</option>
                         </select>
+                        <input type="text" id="found-category-specify" class="hidden" placeholder="Please specify category..." style="margin-top:8px;">
                     </div>
+
+                    <!-- Name una bago Short Description -->
                     <div class="field">
                         <label>Item Name *</label>
                         <input type="text" id="found-item-name" required>
                     </div>
-                    <div class="field">
-                        <label>Date Found *</label>
-                        <input type="date" id="found-date" required>
+                    <div class="field-full">
+                        <label>Short Description *</label>
+                        <textarea id="found-desc" rows="3" placeholder="Short description of the found item..." required></textarea>
                     </div>
+
                     <div class="field">
-                        <label>Location Lost (Inside School Premises) *</label>
-                        <select id="lost-location" required>
+                        <label>Location Inside the School *</label>
+                        <select id="found-location" required>
                             <option value="">-- Select School Location --</option>
                             <option value="Computer Lab">Computer Lab</option>
                             <option value="Library">Library</option>
@@ -210,23 +235,32 @@
                         </select>
                     </div>
                     <div class="field">
-                        <label>Turned Over To *</label>
-                        <input type="text" id="found-turnover" placeholder="e.g. Ms. Dela Cruz" required>
+                        <label>OSA & Companion / Turned Over To *</label>
+                        <input type="text" id="found-turnover" placeholder="e.g. OSA + Ms. Dela Cruz" required>
                     </div>
                     <div class="field-full">
-                        <label>Description *</label>
-                        <textarea id="found-desc" rows="3" placeholder="Describe the item in detail..." required></textarea>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="found-theft" value="Theft">
+                            <span>Possibility of Theft / Stolen</span>
+                        </label>
                     </div>
                     <div class="field">
-                        <label>Upload Photo (optional)</label>
-                        <input type="file" id="found-photo" accept="image/*">
+                        <label>Upload Photo (Max 50MB, optional)</label>
+                        <input type="file" id="found-photo" accept="image/*" data-max-mb="50">
+                        <small class="hint">Maximum file size: 50MB.</small>
+                    </div>
+
+                    <!-- Date sa baba -->
+                    <div class="field">
+                        <label>Date Found *</label>
+                        <input type="date" id="found-date" required>
                     </div>
                 </div>
                 <button type="submit" class="btn btn-primary btn-block">Submit Report</button>
             </form>
         </section>
 
-        
+        <!-- ===== BROWSE ITEMS ===== -->
         <section id="page-browse" class="page">
             <h2>🧺 Organized Items</h2>
 
@@ -236,6 +270,8 @@
                     <option value="all">All Categories</option>
                     <option value="Electronics">📱 Electronics</option>
                     <option value="School Supplies">📚 School Supplies</option>
+                    <option value="Personal Belongings">👜 Personal Belongings</option>
+                    <option value="Paper">📄 Paper</option>
                     <option value="IDs">🪪 IDs</option>
                     <option value="Bags">🎒 Bags</option>
                     <option value="Clothing">👕 Clothing</option>
@@ -262,40 +298,56 @@
             <div id="category-groups"></div>
         </section>
 
-        
+        <!-- ===== TRACK REPORT ===== -->
         <section id="page-track" class="page">
             <h2>📈 Track Report</h2>
-            <p>Enter your tracking number to see the status of your report.</p>
+            <p>Enter your tracking number to see the status of your report, or enter your <strong>case-sensitive secret code</strong> once claimed to delete your report.</p>
             <div class="track-search">
                 <input type="text" id="track-input" placeholder="e.g. CF-2026-000145">
-                <button class="btn btn-primary" onclick="trackReport()">Search</button>
+                <button type="button" class="btn btn-primary" onclick="trackReport()">Search</button>
             </div>
-            <p class="hint">Format: <strong>CF-YYYY-XXXXXX</strong></p>
+            <p class="hint">Format: <strong>CF-YYYY-XXXXXX</strong> (Tracking numbers are case-sensitive; if no record matches, an error will be shown.)</p>
             <div id="track-result"></div>
+
+            <div class="panel" style="margin-top:24px;">
+                <h3>🗑️ Delete Claimed / Retrieved Report Using Secret Code</h3>
+                <p class="hint">Once your item has been claimed/retrieved, enter your Tracking Number and exact <strong>case-sensitive Secret Code</strong> to permanently delete the report.</p>
+                <div class="form-grid">
+                    <div class="field">
+                        <label>Tracking Number *</label>
+                        <input type="text" id="delete-tracking-id" placeholder="e.g. CF-2026-000145">
+                    </div>
+                    <div class="field">
+                        <label>Secret Code (Case-Sensitive) *</label>
+                        <input type="password" id="delete-secret-code" placeholder="Enter exact secret code">
+                    </div>
+                </div>
+                <p id="delete-report-error" class="error hidden"></p>
+                <button type="button" class="btn btn-secondary" onclick="deleteReportWithSecretCode()">Delete Report</button>
+            </div>
         </section>
 
-        
+        <!-- ===== CLAIM ITEM ===== -->
         <section id="page-claim" class="page">
             <h2>📦 Secure Claim Verification</h2>
-            <p>Select a "Ready to Claim" item and verify your identity to release it.</p>
+            <p>Select a "Ready to Claim" item and verify your identity using your auto-generated <strong>case-sensitive secret code</strong> to release it.</p>
             <div class="claim-list" id="claim-list"></div>
         </section>
 
-       
+        <!-- ===== ADMIN LOGIN ===== -->
         <section id="page-admin" class="page">
             <h2>🔐 Admin Login</h2>
             <form id="admin-login-form" class="report-form">
                 <div class="field">
-                    <label>Admin Username</label>
-                    <input type="text" id="admin-user" placeholder="" required>
+                    <label>Admin Username (Case-Sensitive)</label>
+                    <input type="text" id="admin-user" required>
                 </div>
                 <div class="field">
-                    <label>Admin Password</label>
-                    <input type="password" id="admin-pass" placeholder="" required>
+                    <label>Admin Password (Case-Sensitive)</label>
+                    <input type="password" id="admin-pass" required>
                 </div>
                 <button type="submit" class="btn btn-primary btn-block">Login</button>
             </form>
-            
 
             <div id="admin-dashboard" class="hidden">
                 <h3>All Reports</h3>
@@ -305,37 +357,36 @@
 
     </main>
 
-    
+    <!-- ===== CLAIM MODAL ===== -->
     <div id="claim-modal" class="modal hidden">
         <div class="modal-content">
-            <span class="modal-close" onclick="closeClaimModal()">&times;</span>
+            <span class="modal-close" onclick="closeClaimModal()">×</span>
             <h3>🔐 Claim Verification</h3>
-            <p>To release <strong id="modal-item-name"></strong>, please verify the following:</p>
+            <p>To release <strong id="modal-item-name"></strong>, please verify the following (Secret Code is <strong>case-sensitive</strong>):</p>
             <div class="field">
-                <label>Enter Secret Code (created by reporter) *</label>
+                <label>Enter Auto-Generated Secret Code (Case-Sensitive) *</label>
                 <input type="password" id="claim-secret">
             </div>
             <div class="field">
-                <label>Confirm Student ID *</label>
+                <label>Confirm LRN / Student ID *</label>
                 <input type="text" id="claim-sid">
             </div>
             <p id="claim-error" class="error hidden"></p>
-            <button class="btn btn-primary btn-block" onclick="verifyClaim()">Verify &amp; Claim</button>
+            <button type="button" class="btn btn-primary btn-block" onclick="verifyClaim()">Verify & Claim</button>
         </div>
     </div>
 
-    
+    <!-- ===== SUCCESS MODAL ===== -->
     <div id="success-modal" class="modal hidden">
         <div class="modal-content">
-            <span class="modal-close" onclick="closeSuccessModal()">&times;</span>
+            <span class="modal-close" onclick="closeSuccessModal()">×</span>
             <h3>✅ Report Submitted!</h3>
             <div id="success-details"></div>
-            <button class="btn btn-primary" onclick="closeSuccessModal()">OK</button>
+            <button type="button" class="btn btn-primary" onclick="closeSuccessModal()">OK</button>
         </div>
     </div>
 
-
-<!-- ===== FEEDBACK ===== -->
+    <!-- ===== FEEDBACK ===== -->
     <div class="feedback-section">
         <div class="feedback-panel" id="feedback-panel">
             <h3>💬 Feedback</h3>
@@ -359,13 +410,12 @@
         </div>
     </div>
 
-    <center>
     <footer class="site-footer">
         <div class="footer-grid">
             <div class="footer-col">
                 <h4>CLAROFIND</h4>
-                <p>Eclaro Academy Lost &amp; Found Management System</p>
-                <p class="footer-motto">"Helping students recover belongings faster."</p>
+                <p>Eclaro Academy Lost & Found Management System</p>
+                <p class="footer-motto">"Helping students recover belongings faster inside the school."</p>
             </div>
             <div class="footer-col">
                 <h4>Contact Us</h4>
@@ -375,16 +425,14 @@
             </div>
             <div class="footer-col">
                 <h4>Follow Us</h4>
-                <a class="fb-link" href="https://www.facebook.com/profile.php?id=61592714194292" target="_blank" rel="noopener">Click here
-                </a>
+                <a class="fb-link" href="https://www.facebook.com/profile.php?id=61592714194292" target="_blank" rel="noopener">Click here</a>
                 <p class="footer-note">Message us on Facebook for questions, item updates, or concerns.</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 CLAROFIND · Eclaro Academy. All rights reserved.</p>
+            <p>© 2026 CLAROFIND · Eclaro Academy. All rights reserved.</p>
         </div>
     </footer>
-    </center>
 
     <script src="script.js"></script>
 </body>
