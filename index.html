@@ -435,5 +435,27 @@
     </footer>
 
     <script src="script.js"></script>
+    <script>
+      const letterOnlyIds = ["lost-name", "found-name", "feedback-name"];
+      const numberOnlyIds = ["lost-sid", "lost-contact", "found-sid", "claim-sid"];
+
+      letterOnlyIds.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener("input", () => {
+            el.value = el.value.replace(/[^A-Za-zÀ-ÿ\s'-]/g, "");
+          });
+        }
+      });
+
+      numberOnlyIds.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener("input", () => {
+            el.value = el.value.replace(/[^0-9]/g, "");
+          });
+        }
+      });
+    </script>
 </body>
 </html>
